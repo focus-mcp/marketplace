@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-30T18:30:44.314Z",
-  "generatedAt": "2026-11-30 18:30:44",
+  "timestamp": "2026-12-02T01:23:05.013Z",
+  "generatedAt": "2026-12-02 01:23:05",
   "packages": [
     {
       "name": "@focus-mcp/cli",
@@ -613,7 +613,7 @@
       "title": "fix: return zero for top-level help flag",
       "author": "wowsofine",
       "createdAt": "2026-06-07",
-      "ageDays": 175,
+      "ageDays": 177,
       "url": "https://github.com/focus-mcp/cli/pull/147",
       "ciStatus": "success"
     }
