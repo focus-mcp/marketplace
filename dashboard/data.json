@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-07T18:36:26.744Z",
-  "generatedAt": "2026-12-07 18:36:26",
+  "timestamp": "2026-12-08T17:44:35.872Z",
+  "generatedAt": "2026-12-08 17:44:35",
   "packages": [
     {
       "name": "@focus-mcp/cli",
@@ -560,10 +560,10 @@
     {
       "repo": "marketplace",
       "branch": "main",
-      "total": 7,
-      "success": 6,
+      "total": 8,
+      "success": 7,
       "failure": 0,
-      "successRate": 86
+      "successRate": 88
     },
     {
       "repo": "marketplace",
@@ -613,7 +613,7 @@
       "title": "fix: return zero for top-level help flag",
       "author": "wowsofine",
       "createdAt": "2026-06-07",
-      "ageDays": 182,
+      "ageDays": 183,
       "url": "https://github.com/focus-mcp/cli/pull/147",
       "ciStatus": "success"
     }
